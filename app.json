@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "MediBook Hospital",
+    "slug": "medibook-hospital",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.medibook.hospital" },
+    "android": { "package": "com.medibook.hospital" },
+    "web": { "bundler": "metro" }
+  }
+}
